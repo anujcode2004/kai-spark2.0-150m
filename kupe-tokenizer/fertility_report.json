@@ -1,0 +1,150 @@
+{
+  "method": "tokens / whitespace-delimited words, on a held-out Wikipedia slice disjoint from the kupe-tokenizer training corpus",
+  "kupe_tokenizer_vocab_size": 64000,
+  "nandi_tokenizer_vocab_size": 131072,
+  "results": {
+    "en": {
+      "language": "English",
+      "heldout_words": 466112,
+      "kupe_tokenizer": {
+        "tokens": 783160,
+        "fertility": 1.6802
+      },
+      "nandi_tokenizer": {
+        "tokens": 668165,
+        "fertility": 1.4335
+      },
+      "kupe_vs_nandi_ratio": 1.1721
+    },
+    "hi": {
+      "language": "Hindi",
+      "heldout_words": 86623,
+      "kupe_tokenizer": {
+        "tokens": 136390,
+        "fertility": 1.5745
+      },
+      "nandi_tokenizer": {
+        "tokens": 132863,
+        "fertility": 1.5338
+      },
+      "kupe_vs_nandi_ratio": 1.0265
+    },
+    "bn": {
+      "language": "Bengali",
+      "heldout_words": 72078,
+      "kupe_tokenizer": {
+        "tokens": 150480,
+        "fertility": 2.0877
+      },
+      "nandi_tokenizer": {
+        "tokens": 145253,
+        "fertility": 2.0152
+      },
+      "kupe_vs_nandi_ratio": 1.036
+    },
+    "mr": {
+      "language": "Marathi",
+      "heldout_words": 17293,
+      "kupe_tokenizer": {
+        "tokens": 31767,
+        "fertility": 1.837
+      },
+      "nandi_tokenizer": {
+        "tokens": 34178,
+        "fertility": 1.9764
+      },
+      "kupe_vs_nandi_ratio": 0.9295
+    },
+    "ta": {
+      "language": "Tamil",
+      "heldout_words": 59525,
+      "kupe_tokenizer": {
+        "tokens": 140874,
+        "fertility": 2.3666
+      },
+      "nandi_tokenizer": {
+        "tokens": 143263,
+        "fertility": 2.4068
+      },
+      "kupe_vs_nandi_ratio": 0.9833
+    },
+    "te": {
+      "language": "Telugu",
+      "heldout_words": 71398,
+      "kupe_tokenizer": {
+        "tokens": 162965,
+        "fertility": 2.2825
+      },
+      "nandi_tokenizer": {
+        "tokens": 161083,
+        "fertility": 2.2561
+      },
+      "kupe_vs_nandi_ratio": 1.0117
+    },
+    "gu": {
+      "language": "Gujarati",
+      "heldout_words": 18506,
+      "kupe_tokenizer": {
+        "tokens": 32313,
+        "fertility": 1.7461
+      },
+      "nandi_tokenizer": {
+        "tokens": 33954,
+        "fertility": 1.8348
+      },
+      "kupe_vs_nandi_ratio": 0.9517
+    },
+    "kn": {
+      "language": "Kannada",
+      "heldout_words": 24116,
+      "kupe_tokenizer": {
+        "tokens": 60534,
+        "fertility": 2.5101
+      },
+      "nandi_tokenizer": {
+        "tokens": 62134,
+        "fertility": 2.5765
+      },
+      "kupe_vs_nandi_ratio": 0.9742
+    },
+    "ml": {
+      "language": "Malayalam",
+      "heldout_words": 42799,
+      "kupe_tokenizer": {
+        "tokens": 113968,
+        "fertility": 2.6629
+      },
+      "nandi_tokenizer": {
+        "tokens": 123329,
+        "fertility": 2.8816
+      },
+      "kupe_vs_nandi_ratio": 0.9241
+    },
+    "pa": {
+      "language": "Punjabi",
+      "heldout_words": 41793,
+      "kupe_tokenizer": {
+        "tokens": 64821,
+        "fertility": 1.551
+      },
+      "nandi_tokenizer": {
+        "tokens": 68160,
+        "fertility": 1.6309
+      },
+      "kupe_vs_nandi_ratio": 0.951
+    },
+    "or": {
+      "language": "Odia",
+      "heldout_words": 24869,
+      "kupe_tokenizer": {
+        "tokens": 45076,
+        "fertility": 1.8125
+      },
+      "nandi_tokenizer": {
+        "tokens": 59248,
+        "fertility": 2.3824
+      },
+      "kupe_vs_nandi_ratio": 0.7608
+    }
+  }
+}
